@@ -1,0 +1,20 @@
+IMAGENES POR CATEGORIA DE EVENTO
+================================
+Sube aqui una imagen por categoria. El nombre del archivo es el nombre de la
+categoria en minusculas y sin tildes:
+
+  conciertos.jpg
+  deportes.jpg
+  conferencias.jpg
+  talleres.jpg
+  festivales.jpg
+  teatro.jpg
+  exposiciones.jpg
+  otros.jpg
+
+- Tambien se aceptan .jpeg, .png y .webp (si hay varias, se usa en este orden: jpg, jpeg, png, webp).
+- Tamano recomendado: 1200 x 600 px (horizontal), menos de 500 KB. Deja lo importante en el centro,
+  porque la imagen se recorta distinto en las tarjetas y en el detalle del evento.
+- Todos los eventos de una categoria usan su imagen. Si falta el archivo, se muestra el
+  degradado violeta de siempre.
+- Una categoria nueva sigue la misma regla: "Danza" -> danza.jpg, "Música" -> musica.jpg.
